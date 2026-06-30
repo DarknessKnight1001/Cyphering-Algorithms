@@ -15,5 +15,5 @@ Si se quiere añadir en otro nivel, modificar la parte del string mencionado que
 Debido a la naturaleza de las operaciones de la criptografía, a menudo puede resultar útil el uso de los comandos "xxd mi_archivo.txt" y "xxd -p mi_archivo.txt" para poder ver su contenido en hexadecimal.
 
 Los otros dos códigos (que no son Cyphers) son:
-- Calculo_Estadistico.c: Dado un fichero de texto de entrada (lo espera en su mismo nivel de carpeta) con un conjunto de números separados por saltos de línea, calcula su media, desviación estándar y E. Es importante que los valores estén en formato americano (usar puntos en lugar de comas para representar los decimales) y que no se añadan más saltos de línea que números.
+- Calculo_Estadistico.c: Dado un fichero de texto de entrada (lo espera en su mismo nivel de carpeta) con un conjunto de números separados por saltos de línea, calcula su media, desviación estándar y margen de error. Está configurado con Z=1.65, por lo que sus cálculos son para un intervalo de confianza del 90%. Es importante que los valores estén en formato americano (usar puntos en lugar de comas para representar los decimales) y que no se añadan más saltos de línea que números.
 - Generador_de_texto.c: Genera un texto aleatorio de un número de GB determinado. Se usó para generar las cargas.
